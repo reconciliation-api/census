@@ -34,6 +34,10 @@ It supports version 0.1 of the protocol.
 [reconcile-csv](https://okfnlabs.org/projects/reconcile-csv/) is a Clojure based project can be used to run a reconciliation service off any CSV file.
 It supports version 0.1 of the protocol.
 
+## skohub-reconcile
+
+Software to serve [SKOS](https://www.w3.org/TR/2009/REC-skos-reference-20090818/) vocabularies according the Reconciliation API specification, available [on GitHub](https://github.com/skohub-io/skohub-reconcile/) for self-hosting or as an alpha service available at [https://reconcile-publish.skohub.io/](https://reconcile-publish.skohub.io/).
+
 ## Hosted services
 
 A list of hosted services is maintained on Wikidata and can be viewed
