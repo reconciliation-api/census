@@ -24,3 +24,4 @@ to support.
 | [Footlight Console](https://console.footlight.io) (SaaS not open to public)                                   | 0.2                |
 | [Footlight CMS](http://cms.footlight.io) (SaaS CMS by invitation only)                                        | 1.0-draft          |
 | [Artsdata.ca](https://kg.artsdata.ca) (Ruby on Rails/React App)                                               | 1.0-draft          |
+| [Artsdata MCP Server](https://docs.artsdata.ca/architecture/mcp-server) (Ruby on Rails)                       | 1.0-draft          |
